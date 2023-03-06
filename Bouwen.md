@@ -1,7 +1,7 @@
 # Bouwen
 In de bouwfase realiseer ik de beslissingen uit de ontwerpfase. Ik bouw de website met Node, Express en EJS op de server en ik gebruik client-side technieken HTML, CSS of JS voor het responsive ontwerp of interactieve functionaliteiten.
 
-##HTML Technieken
+## HTML Technieken
 
 ## CSS Technieken 
 
