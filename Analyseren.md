@@ -18,8 +18,12 @@ In deze leertaak heb ik gebruik gemaakt van een project board om meer grip te kr
 -
 
 ## Briefing/debriefing
+Het schrijven van een debriefing is noodzakelijk voor mij om te controleren of ik alles goed hebt begrepen en geconcretiseerd.
 
-Schrijf een debriefing. De debriefing is noodzakelijk voor de opdrachtgever om na te gaan of duidelijk is overgekomen wat hij voor ogen had. Maar ook voor jou om te controleren of je alles goed hebt begrepen en geconcretiseerd.
+<img width="491" alt="Screenshot 2023-03-06 at 15 36 49" src="https://user-images.githubusercontent.com/106346778/223141118-a0d2a454-4e0c-44e4-902f-0e6525aa979f.png">
+
+
+
 
 
 ## Sprintplanning Miro-board
