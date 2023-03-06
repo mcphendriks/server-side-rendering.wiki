@@ -6,6 +6,14 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voere
 
 Je leert hoe je server-side data kunt gebruiken voor het maken van een website.
 
+## User Story backlog 
+
+## Projectboard
+In deze leertaak heb ik gebruik gemaakt van een project board om meer grip te krijgen op mijn taken en issues ingeschoten en vervolgens onderverdeeld volgens de MOSCOW-methode.
+
+- [Project-board Buurtcampus-Oost](https://github.com/users/mcphendriks/projects/2/views/2?layout=board)
+-
+
 ## Briefing/debriefing
 
 Schrijf een debriefing. De debriefing is noodzakelijk voor de opdrachtgever om na te gaan of duidelijk is overgekomen wat hij voor ogen had. Maar ook voor jou om te controleren of je alles goed hebt begrepen en geconcretiseerd.
