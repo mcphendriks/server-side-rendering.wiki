@@ -7,6 +7,9 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voere
 Je leert hoe je server-side data kunt gebruiken voor het maken van een website.
 
 ## User Story backlog 
+* ### [Als buurtbewoner wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje om te ruilen](https://github.com/fdnd-agency/buurtcampus-oost/issues/3)
+* ### [Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen](https://github.com/fdnd-agency/buurtcampus-oost/issues/14)
+* ### [Als buurtbewoner wil ik op verschillende manieren stekjes kunnen filteren, om te bepalen of ik een stekje wil hebben](https://github.com/fdnd-agency/buurtcampus-oost/issues/4)
 
 ## Projectboard
 In deze leertaak heb ik gebruik gemaakt van een project board om meer grip te krijgen op mijn taken en issues ingeschoten en vervolgens onderverdeeld volgens de MOSCOW-methode.
