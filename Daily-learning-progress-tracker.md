@@ -1,8 +1,10 @@
 Voor het dagelijks reflecteren heb ik de STAR-methode gebruikt om zicht te krijgen in mijn leerproces en eigen handelen. 
 
-**day 1 | 06-maart 2023** G
-gedrag critere voor debriefing : Probleemoplossend vermogen: Je analyseert een vraag en volgt de aangeboden oplossingsrichting.
-Debriefing schrijven:
+**day 1 | 06-maart 2023** 
+
+
+Gedrag criteria voor debriefing: Probleemoplossend vermogen: Je analyseert een vraag en volgt de aangeboden oplossingsrichting.
+
 
 Vandaag heb ik samen met medestudenten en de opdrachtgever gewerkt aan het project voor de buurtcampus. We hebben een interface inventory gemaakt en een selectie gemaakt van relevant studentenwerk uit semester 1. Daarnaast heb ik geanalyseerd welke content uit de REST API kan worden gebruikt voor de geselecteerde user stories. 
 
