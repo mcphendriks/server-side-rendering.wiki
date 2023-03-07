@@ -1,6 +1,9 @@
 Voor het dagelijks reflecteren heb ik de STAR-methode gebruikt om zicht te krijgen in mijn leerproces en eigen handelen. 
 
-**day 1 | 06-maart 2023** 
+**day 1 | 06-maart 2023** Time: 11:00 tot 17:00
+
+***
+
 
 
 **Gedrag criteria voor debriefing: Probleemoplossend vermogen: Je analyseert een vraag en volgt de aangeboden oplossingsrichting.**
@@ -17,5 +20,8 @@ _ERROR INSTALLATIE PROCES_
 <img width="500" alt="Screenshot 2023-03-06 at 18 13 45" src="https://user-images.githubusercontent.com/106346778/223370261-faba9208-0ba3-4bf8-8cf6-434b5b87bf95.png">
 
 
+**day 2 | 07-maart 2023** 
+
+***
 
 
