@@ -19,9 +19,26 @@ _ERROR INSTALLATIE PROCES_
 
 <img width="500" alt="Screenshot 2023-03-06 at 18 13 45" src="https://user-images.githubusercontent.com/106346778/223370261-faba9208-0ba3-4bf8-8cf6-434b5b87bf95.png">
 
+<img width="500" alt="Screenshot 2023-03-06 at 18 13 45" src="https://user-images.githubusercontent.com/106346778/223496813-d5353704-310a-4b1c-862b-5790988c8c80.png">
+
+Server-side V.S Client-side
+<img width="500" alt="Screenshot 2023-03-06 at 16 13 59" src="https://user-images.githubusercontent.com/106346778/223496832-69a265c2-825c-472f-96fe-23e8c794e6dc.png">
+
+
 
 **day 2 | 07-maart 2023** 
 
 ***
+
+Vandaag heb ik een webdesign inspo board gemaakt ter inspiratie voor mijn webpagina. Daarnaast heb ik code animatie inspiratie toegevoegd die ik wil gaan gebruiken voor mijn design. Vervolgens ben ik begonnen aan lofi-schetsen maken om te kijken wat ik wil gaan bouwen en deze gedeeltelijk al uitgewerkt in figma. 
+
+ Web-design inventory inspo
+
+<img width="500" alt="Screenshot 2023-03-07 at 18 14 32" src="https://user-images.githubusercontent.com/106346778/223497978-c05cb158-9bc6-4ec8-a8b0-8db3d3656247.png">
+
+Code-design inventory inspo
+
+<img width="500" alt="Screenshot 2023-03-07 at 18 15 00" src="https://user-images.githubusercontent.com/106346778/223497993-e69db1d0-131a-4777-802e-0e741c115263.png">
+
 
 
