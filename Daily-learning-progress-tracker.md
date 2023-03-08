@@ -2,7 +2,7 @@
 
 Voor het dagelijks reflecteren heb ik de STAR-methode gebruikt om zicht te krijgen in mijn leerproces en eigen handelen. 
 
-### day 1 | 06-maart 2023** Time: 11:00 tot 17:00 (6uur)
+### Day 1 | 06-maart 2023** Time: 11:00 tot 17:00 (6 uur)
 
 ***
 
@@ -28,9 +28,12 @@ Server-side V.S Client-side
 
 
 
-### day 2 | 07-maart 2023** 
+### Day 2 | 07-maart 2023** (13:00 tot 17:00 (4 uur)
 
 ***
+
+_**Gekke dingen maken dinsdag. **_
+
 
 Vandaag heb ik een webdesign inspo board gemaakt ter inspiratie voor mijn webpagina. Daarnaast heb ik code animatie inspiratie toegevoegd die ik wil gaan gebruiken voor mijn design. Vervolgens ben ik begonnen aan lofi-schetsen maken om te kijken wat ik wil gaan bouwen en deze gedeeltelijk al uitgewerkt in figma. 
 
@@ -43,4 +46,5 @@ Code-design inventory inspo
 <img width="500" alt="Screenshot 2023-03-07 at 18 15 00" src="https://user-images.githubusercontent.com/106346778/223497993-e69db1d0-131a-4777-802e-0e741c115263.png">
 
 
+### Day 3 | 08-maart 2023** (13:00 tot 17:00 ()
 
