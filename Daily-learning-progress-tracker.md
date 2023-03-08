@@ -1,6 +1,8 @@
+# Daily progress tracker
+
 Voor het dagelijks reflecteren heb ik de STAR-methode gebruikt om zicht te krijgen in mijn leerproces en eigen handelen. 
 
-**day 1 | 06-maart 2023** Time: 11:00 tot 17:00
+### day 1 | 06-maart 2023** Time: 11:00 tot 17:00
 
 ***
 
@@ -26,7 +28,7 @@ Server-side V.S Client-side
 
 
 
-**day 2 | 07-maart 2023** 
+### day 2 | 07-maart 2023** 
 
 ***
 
