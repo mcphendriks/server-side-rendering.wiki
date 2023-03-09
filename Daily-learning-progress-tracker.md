@@ -163,9 +163,11 @@ De focus lag vandaag voornamelijk op het ontwikkelen van de benodigde code om kl
 
 ### Day 4 | 08-maart 2023** (11:00 tot 17:00 (5 uur)
 
-Situatie: De planning voor vandaag 
+**Situatie:**
+De planning voor vandaag:
+
 <img width="360" alt="Screenshot 2023-03-09 at 11 27 57" src="https://user-images.githubusercontent.com/106346778/223997275-96fc6aa6-3649-48d8-b0eb-62065f8dfb00.png">
 
-Taak/actie:
+**Taak/actie:**
 
-Reflectie/resultaat:
+**Reflectie/resultaat:**
