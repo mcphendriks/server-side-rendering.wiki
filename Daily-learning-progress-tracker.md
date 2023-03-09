@@ -6,8 +6,6 @@ Voor het dagelijks reflecteren heb ik de STAR-methode gebruikt om zicht te krijg
 
 ***
 
-
-
 **Gedrag criteria voor debriefing: Probleemoplossend vermogen: Je analyseert een vraag en volgt de aangeboden oplossingsrichting.**
 
 
@@ -24,20 +22,11 @@ _ERROR INSTALLATIE PROCES_
 <img width="500" alt="Screenshot 2023-03-06 at 18 13 45" src="https://user-images.githubusercontent.com/106346778/223496813-d5353704-310a-4b1c-862b-5790988c8c80.png">
 
 Server-side V.S Client-side
+
 <img width="500" alt="Screenshot 2023-03-06 at 16 13 59" src="https://user-images.githubusercontent.com/106346778/223496832-69a265c2-825c-472f-96fe-23e8c794e6dc.png">
 
 
-
-### Day 2 | 07-maart 2023** (13:00 tot 17:00 (4 uur)
-
-***
-
-_**Gekke dingen maken dinsdag. **_
-
-
-Vandaag heb ik een webdesign inspo board gemaakt ter inspiratie voor mijn webpagina. Daarnaast heb ik code animatie inspiratie toegevoegd die ik wil gaan gebruiken voor mijn design. Vervolgens ben ik begonnen aan lofi-schetsen maken om te kijken wat ik wil gaan bouwen en deze gedeeltelijk al uitgewerkt in figma. 
-
- Web-design inventory inspo
+Web-design inventory inspo
 
 <img width="500" alt="Screenshot 2023-03-07 at 18 14 32" src="https://user-images.githubusercontent.com/106346778/223497978-c05cb158-9bc6-4ec8-a8b0-8db3d3656247.png">
 
@@ -45,6 +34,138 @@ Code-design inventory inspo
 
 <img width="500" alt="Screenshot 2023-03-07 at 18 15 00" src="https://user-images.githubusercontent.com/106346778/223497993-e69db1d0-131a-4777-802e-0e741c115263.png">
 
+"Ik heb vandaag een inspiratiebord voor webdesign gemaakt om ideeën op te doen voor mijn de pagina van de Buurtcampus. Bovendien heb ik animatie-inspiratie voor de code toegevoegd, die ik wil gebruiken voor mijn ontwerp. Vervolgens ben ik begonnen met het maken van lo-fi schetsen om te zien wat ik wil bouwen, en ik heb deze gedeeltelijk uitgewerkt in Figma."
 
-### Day 3 | 08-maart 2023** (13:00 tot 17:00 ()
+Ik heb besloten om voor schets 1 te gaan en overweeg nog wat aanpassingen te maken met betrekking tot de juiste lay-out. Hoewel ik tevreden ben met het overzicht van de plantenpagina, ben ik nog steeds aan het twijfelen over de indeling van andere pagina's. Bovendien ondervond ik wat moeilijkheden bij het kiezen van de juiste lay-out en het implementeren van de technische functies in de code."
 
+
+### Day 2 | 07-maart 2023** (13:00 tot 17:00 (4 uur)
+
+***
+
+ _**Gekke dingen maken dinsdag.**_     
+
+***
+   
+
+**Situatie:** 
+Vandaag in de les van Cyd hebben we geleerd hoe we een text-moving animation scroll trigger mouse moving animation kunnen namaken van deze [website]( https://mercurestudio.com/)
+
+**Actie:**
+Na de les heb ik een kort onderzoek uitgevoerd over hoe ik GSAP kan installeren en heb ik nieuwe "properties" onderzocht die Cyd heeft gebruikt
+
+ - **Wat is GSAP?** 
+GSAP is een animatie library die je animatie workflow versnelt door het toevoegen van kleine JavaScript-bestanden via het platform GreenSock. Met GSAP kun je eenvoudig en snel complexe animaties maken en uitvoeren (https://greensock.com/docs/v3/Installation).
+
+- **GSAP Installatie**
+GSAP kan op verschillende manieren worden geïmporteerd. In de les hebben we GSAP geïmporteerd door een scripttag te gebruiken in de HTML. Omdat we met Node.js werken, heb ik hieronder ook de stappen beschreven om GSAP via NPM te installeren:
+
+``` 
+Stap 1: Open de terminal
+Stap 2: Ga naar de map waar je je project wilt maken.
+Stap 3: typ commando: npm install gsap
+stap 4: Importeer GSAP in je JavaScript-bestand 
+```
+"In de afbeelding staat een voorbeeld van de animatie plugins die je kunt importeren door de bijbehorende code te kopiëren en in je project te plakken, of door de plugin sectie "module/npm" te bundelen met de rest van je JavaScript-code. 
+<img width="881" alt="Screenshot 2023-03-09 at 09 55 14" src="https://user-images.githubusercontent.com/106346778/223970727-e3aca524-0f30-4065-a5e6-f52aa073fa30.png">
+
+Scroll trigger animation scrips
+```
+<script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+```
+
+GSAP Materiaal: 
+
+- [Wat is gsap?](https://www.youtube.com/watch?v=-riXBjDfvOw)
+- [Green sock](https://greensock.com/docs/v3/Installation)
+- [GSAP Learn](https://www.youtube.com/watch?v=m6PDUIF24v4)
+- [Start with Gsap](https://greensock.com/get-started/)
+- [Cyd code ehbo lesje](https://github.com/Sidstumple/fdnd-ehbo-lesje/blob/main/mercure.html)
+
+Deze properties zijn nieuw voor mij (les Cyd): 
+
+1. JS: _Markers: true_ = Laat zien waar de animatie begint en eindigd. 
+2. CS: cubic-bezier() is een functie en kan gebruikt worden met de volgende properties: animation-timing-function en transition-timing-function. Cubic-bezier() heeft vier punten P0, P1, P2 en P3. P0 en P3 zijn het begin en einde van de curve. P0 is (0, 0) en is de starttijd en beginstatus, P3 is (1, 1) en vertegenwoordigt de eindtijd en eindstatus.
+[Cubic bezier library](https://cubic-bezier.com/#.17,.67,.2,.77)
+
+Vandaag heb ik inspiratie opgedaan vanuit webdesign miro-boards en ideeën geschetst. Daarnaast heb ik ook een kleurenpalet gemaakt en de gekozen schetsen verder uitgewerkt in Figma.
+
+Ideeen schetsen:
+<img width="500" src="https://user-images.githubusercontent.com/106346778/223985489-2d5c3abf-c476-443a-bc41-74c9fe2aa571.jpg">
+
+<img width="500" src="https://user-images.githubusercontent.com/106346778/223985460-048ee7b3-40be-4bbd-8e56-21ce5e3be891.jpg">
+
+Figma design: 
+
+<img width="429" alt="Screenshot 2023-03-09 at 10 55 08" src="https://user-images.githubusercontent.com/106346778/223986763-dee008ac-0ac6-4a23-a798-5115444b4448.png">
+
+Kleurenpalet: 
+
+<img width="500" alt="Screenshot 2023-03-09 at 10 55 29" src="https://user-images.githubusercontent.com/106346778/223986880-6eddead4-6c1a-44d5-8a01-9db5a60e2ca1.png">
+
+
+
+### Day 3 | 08-maart 2023** (13:00 tot 17:00 (4 uur)
+
+**Situatie:**
+Vanwege de workshop van vanochtend heb ik besloten om de design werkzaamheden voorlopig opzij te zetten en me te concentreren op het in kaart brengen van de pagina structuur en het opdelen van de HTML in Ejs. 
+
+**Actie:**
+Om bovenstaand te bereiken heb ik een sitemap en een wireframe gemaakt om een overzicht te krijgen van welke pagina's aan elkaar gekoppeld moeten worden. In het wireframe heb ik groen gemarkeerd welke data ik uit de API kan halen en rood aangegeven welke code ik hiervoor zal gebruiken. Hierbij heb ik rekening gehouden met de user stories. 
+
+**Resultaat:**
+
+Side-map:
+
+<img width="500" alt="Screenshot 2023-03-09 at 10 29 21" src="https://user-images.githubusercontent.com/106346778/223979259-969114db-6834-4e5f-8c11-5c098c2bda98.png">
+
+Wireframe:
+
+<img width="500" src="https://user-images.githubusercontent.com/106346778/223983218-ba8d77a5-3404-414b-a82e-baa1a51d3b3b.jpg">
+
+Set-up HTML code: 
+```
+ <!-- Stekjes cards in een foreach loop -->
+    <% stekjes.forEach(stekjes=> { %>
+        <article class="leaf-cards" aria-label="Beschikbaar stekje">
+            <ol>
+                <ul>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </ol>
+
+            <img src="/" alt>
+            <div class="leaf-cards-content">
+                <h2>
+                    <%= stekjes.naam %>
+                </h2>
+                <p>
+                    <%= stekjes.aanmelddatum %>
+                </p>
+                <p>hagasgasgasgas</p>
+                <button>Reserveer</button>
+            </div>
+
+
+        </article>
+        <% }) %>
+```
+
+**Reflectie**:
+De focus lag vandaag voornamelijk op het ontwikkelen van de benodigde code om klaar te zijn voor de sprint review op vrijdag. Dit betekende dat het afmaken van het design niet mogelijk was omdat het efficiënter was om aan de code te werken. Ik heb daarom mijn tijd besteed aan het opstellen van een gedetailleerde planning en het opdelen van de code in verschillende taken, zodat ik me kan concentreren op de belangrijkste onderdelen om op tijd klaar te zijn voor de sprint review.
+
+
+
+### Day 4 | 08-maart 2023** (11:00 tot 17:00 (5 uur)
+
+Situatie: De planning voor vandaag 
+<img width="360" alt="Screenshot 2023-03-09 at 11 27 57" src="https://user-images.githubusercontent.com/106346778/223997275-96fc6aa6-3649-48d8-b0eb-62065f8dfb00.png">
+
+Taak/actie:
+
+Reflectie/resultaat:
