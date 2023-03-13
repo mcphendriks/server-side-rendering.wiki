@@ -1,6 +1,12 @@
 # Daily progress tracker
 
 Voor het dagelijks reflecteren heb ik de STAR-methode gebruikt om zicht te krijgen in mijn leerproces en eigen handelen. 
+Voor sprint 8 moet ik bewijslast ophalen voor deze gedragscriteria:
+
+- C: Je luistert en vraagt door, neemt wat een ander zegt serieus
+- C: Je kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden
+- P: Je combineert aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren
+- L: Je volgt aangeboden internationale ontwikkelingen in het vakgebied
 
 ## WEEK ONE 
 
