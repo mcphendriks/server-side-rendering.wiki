@@ -193,7 +193,8 @@ JS best practices Code: Naamgeving, Consistentie, DRY, Var, let, const, For loop
 - Var, let, const: BRON + mini research var let const 
 - For loop vs forEach: wat is het verschil -> klein onderzoekje 
 - Zie onderstaande voorbeelden voor best practices: 
-<img width="500" alt="Screenshot 2023-03-13 at 09 19 18" src="https://user-images.githubusercontent.com/106346778/224645053-db5c6902-ed2d-4348-8356-68d476e5ca27.png">
+
+<img width="250" alt="Screenshot 2023-03-13 at 09 19 18" src="https://user-images.githubusercontent.com/106346778/224645053-db5c6902-ed2d-4348-8356-68d476e5ca27.png">
 
 <img width="250" alt="Screenshot 2023-03-13 at 09 19 10" src="https://user-images.githubusercontent.com/106346778/224645059-b9a74acf-6d49-4e49-8423-541f8d4397bb.png">
 
@@ -223,6 +224,20 @@ Ingeschoten issues bij medestudenten:
 Issues mijn repository: 
 
 Wat heb ik geleerd en wat kan ik beter doen? 
+
+## WEEK TWO 
+
+***
+
+### Day 6 | 13-maart 2023** 
+
+**Situatie:**
+
+
+**Taak/actie:**
+
+**Reflectie resultaat:**
+
  
 
 
