@@ -233,6 +233,8 @@ Wat heb ik geleerd en wat kan ik beter doen?
 
 **Situatie:**
 
+<img width="250" alt="Screenshot 2023-03-13 at 09 32 22" src="https://user-images.githubusercontent.com/106346778/224648061-4c518d9b-61df-4c87-abe8-a5395ffac2cf.png">
+
 
 **Taak/actie:**
 
