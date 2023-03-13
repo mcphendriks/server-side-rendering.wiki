@@ -2,6 +2,10 @@
 
 Voor het dagelijks reflecteren heb ik de STAR-methode gebruikt om zicht te krijgen in mijn leerproces en eigen handelen. 
 
+## WEEK ONE 
+
+***
+
 ### Day 1 | 06-maart 2023** Time: 11:00 tot 17:00 (6 uur)
 
 ***
@@ -161,7 +165,7 @@ De focus lag vandaag voornamelijk op het ontwikkelen van de benodigde code om kl
 
 
 
-### Day 4 | 08-maart 2023** (11:00 tot 17:00 (5 uur)
+### Day 4 | 08-maart 2023** (11:00 tot 16:00 (4 uur)
 
 **Situatie:**
 De planning voor vandaag:
@@ -169,5 +173,59 @@ De planning voor vandaag:
 <img width="360" alt="Screenshot 2023-03-09 at 11 27 57" src="https://user-images.githubusercontent.com/106346778/223997275-96fc6aa6-3649-48d8-b0eb-62065f8dfb00.png">
 
 **Taak/actie:**
+Vandaag heb ik het Figma design afgerond en de breakdown schets afgemaakt en vervolgens een begin stukje gemaakt aan de nav-bar en kaartjes. 
+Ik merk dat ik het style met css nog best lastig vindt om het werkelijke design uit te werken. 
 
 **Reflectie/resultaat:**
+
+### Day 4 | 08-maart 2023** (10:00 tot 13:00 (3 uur)
+
+**Situatie:**
+Refactoring van de mijn code en van medeklasgenoten.
+
+**Taak/actie:**
+Tijdens de code review heb ik moet ik letten op een aantal practices, onder andere: 
+
+JS best practices Code: Naamgeving, Consistentie, DRY, Var, let, const, For loop vs for Eacho, InlineCSS in JSo,Cache elementen in variabelen
+-  Naamgeving: EN, Omschrijft het wat er in opgeslagen staat, camelCase
+- Consistentie Code: Semicolons, Emptylines, “...”  ||  ‘....’
+- DRY: Het gevoel dat het slimmer kan, Gevoelig voor fouten, Ben je jezelf aan het herhalen?
+- Var, let, const: BRON + mini research var let const 
+- For loop vs forEach: wat is het verschil -> klein onderzoekje 
+- Zie onderstaande voorbeelden voor best practices: 
+<img width="500" alt="Screenshot 2023-03-13 at 09 19 18" src="https://user-images.githubusercontent.com/106346778/224645053-db5c6902-ed2d-4348-8356-68d476e5ca27.png">
+
+<img width="250" alt="Screenshot 2023-03-13 at 09 19 10" src="https://user-images.githubusercontent.com/106346778/224645059-b9a74acf-6d49-4e49-8423-541f8d4397bb.png">
+
+<img width="250" alt="Screenshot 2023-03-13 at 09 19 32" src="https://user-images.githubusercontent.com/106346778/224645039-1c2d9063-530e-4dc3-965b-0a2565ec79dc.png">
+
+
+
+
+**Reflectie/resultaat:**
+
+_opdracht: lijst best practices sprint 1_ 
+Naamgeving: passende naamgeving, consistentie kebab-case V.S camelcase. geen onnodige ID gebruiken
+DRY: custom properties voor een DRY-code
+Toegankelijkheid
+Semantische HTML
+Don't use css in html
+elegante oplossingen 
+Responsive design
+Nesting
+Gebruik maken van em rem 
+Pseudo element
+Const let var
+
+_Code review studenten_
+
+Ingeschoten issues bij medestudenten:
+Issues mijn repository: 
+
+Wat heb ik geleerd en wat kan ik beter doen? 
+ 
+
+
+
+
+
