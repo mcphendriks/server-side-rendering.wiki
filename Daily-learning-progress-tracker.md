@@ -259,5 +259,11 @@ Variabelen aangepast in plaats van hard-coderende kleuren gebruiken en globaal t
 
 Combineer selectors: In plaats van .nav-link ul en .nav-link li te gebruiken heb ik ze gecombineerd .nav-link > ul > li. Dit maakt uw CSS  gemakkelijker leesbaar.
 
+Lighthouse test: 
+<img width="500" alt="Screenshot 2023-03-15 at 14 13 03" src="https://user-images.githubusercontent.com/106346778/225319442-23cd9cc0-e587-4601-aa95-823fbf44fce7.png">
+
+<img width="400" alt="Screenshot 2023-03-15 at 14 14 49" src="https://user-images.githubusercontent.com/106346778/225319870-03fd8b2a-bd68-4070-9b12-cb1bbd769827.png">
+
+
 
 
