@@ -44,7 +44,7 @@ Code-design inventory inspo
 
 <img width="500" alt="Screenshot 2023-03-07 at 18 15 00" src="https://user-images.githubusercontent.com/106346778/223497993-e69db1d0-131a-4777-802e-0e741c115263.png">
 
-"Ik heb vandaag een inspiratiebord voor webdesign gemaakt om ideeën op te doen voor mijn de pagina van de Buurtcampus. Bovendien heb ik animatie-inspiratie voor de code toegevoegd, die ik wil gebruiken voor mijn ontwerp. Vervolgens ben ik begonnen met het maken van lo-fi schetsen om te zien wat ik wil bouwen, en ik heb deze gedeeltelijk uitgewerkt in Figma."
+"Ik heb vandaag een inspiratiebord voor webdesign gemaakt om ideeën op te doen voor mijn pagina van de Buurtcampus. Bovendien heb ik animatie-inspiratie voor de code toegevoegd, die ik wil gebruiken voor mijn ontwerp. Vervolgens ben ik begonnen met het maken van lo-fi schetsen om te zien wat ik wil bouwen, en ik heb dit gedeeltelijk uitgewerkt in Figma."
 
 Ik heb besloten om voor schets 1 te gaan en overweeg nog wat aanpassingen te maken met betrekking tot de juiste lay-out. Hoewel ik tevreden ben met het overzicht van de plantenpagina, ben ik nog steeds aan het twijfelen over de indeling van andere pagina's. Bovendien ondervond ik wat moeilijkheden bij het kiezen van de juiste lay-out en het implementeren van de technische functies in de code."
 
