@@ -265,5 +265,8 @@ Lighthouse test:
 <img width="400" alt="Screenshot 2023-03-15 at 14 14 49" src="https://user-images.githubusercontent.com/106346778/225319870-03fd8b2a-bd68-4070-9b12-cb1bbd769827.png">
 
 
+<img width="400" alt="Screenshot 2023-03-15 at 14 34 42" src="https://user-images.githubusercontent.com/106346778/225325086-30b7c6d2-d1bf-4f86-90af-cb9ea12ffa82.png">
+
+
 
 
