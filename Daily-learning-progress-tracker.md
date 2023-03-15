@@ -251,9 +251,13 @@ Wat heb ik geleerd en wat kan ik beter doen?
 <img width="300" alt="Screenshot 2023-03-15 at 11 26 25" src="https://user-images.githubusercontent.com/106346778/225281778-d695220f-3226-4b51-9f1b-99c2b2c467b0.png">
 
 https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-expanded
--Semantic HTML
+Semantiche HTML 
+-Refactor navigation bar: in plaats van een div met class "toggle-knop" een button element gebruikt met een aria-label om de toegankelijkheid en semantiek te verbeteren.
 
+Refactor CSS: 
+Variabelen aangepast in plaats van hard-coderende kleuren gebruiken en globaal te gebruiken, zodat ik het later style makkelijk kan aanpassen.
 
+Combineer selectors: In plaats van .nav-link ul en .nav-link li te gebruiken heb ik ze gecombineerd .nav-link > ul > li. Dit maakt uw CSS  gemakkelijker leesbaar.
 
 
 
