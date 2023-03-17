@@ -17,20 +17,22 @@ In deze leertaak heb ik gebruik gemaakt van een project board om meer grip te kr
 - [Project-board Buurtcampus-Oost](https://github.com/users/mcphendriks/projects/2/views/2?layout=board)
 -
 
-## Briefing/debriefing
+## Briefing
 Het schrijven van een debriefing is noodzakelijk voor mij om te controleren of ik alles goed hebt begrepen en geconcretiseerd.
 
-<img width="491" alt="Screenshot 2023-03-06 at 15 36 49" src="https://user-images.githubusercontent.com/106346778/223141118-a0d2a454-4e0c-44e4-902f-0e6525aa979f.png">
-
-
-
-
-
-## Sprintplanning Miro-board
+**Sprintplanning Miro-board**
 In het Miro-board staat een verzameling van relevante studenten werk dat is gemaakt in Semester 1. 
 Samen met ons team hebben wij per user story geanalyseerd welke content in de REST API staat.
 
 <img width="800" alt="Screenshot 2023-03-06 at 13 24 11" src="https://user-images.githubusercontent.com/106346778/223109639-2754597a-dc5c-41cd-8cd8-eb11c8d04396.png">
+
+## Debriefing 
+
+<img width="491" alt="Screenshot 2023-03-06 at 15 36 49" src="https://user-images.githubusercontent.com/106346778/223141118-a0d2a454-4e0c-44e4-902f-0e6525aa979f.png">
+
+Reactie opdrachtgever: 
+
+<img width="500" alt="Screenshot 2023-03-17 at 11 58 58" src="https://user-images.githubusercontent.com/106346778/225886512-1fde0d5b-0377-431b-b491-9e3b14610c07.png">
 
 
 ## Inrichten ontwikkelomgeving
