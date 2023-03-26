@@ -54,7 +54,7 @@ Server-side V.S Client-side
 <img width="500" alt="Screenshot 2023-03-06 at 16 13 59" src="https://user-images.githubusercontent.com/106346778/223496832-69a265c2-825c-472f-96fe-23e8c794e6dc.png">
 
 
-### Bronnen analyse fase
+### Bronnen analyse-fase
 
 * [Introduction to the server side](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Introduction)
 * [Client-side vs. Server-side: what’s the difference?](https://medium.com/@donotapply/client-side-vs-server-side-whats-the-difference-a933341cd60e)
