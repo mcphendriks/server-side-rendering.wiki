@@ -12,7 +12,7 @@ Je leert hoe je server-side data kunt gebruiken voor het maken van een website.
 * Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen
 * Als buurtbewoner wil ik op verschillende manieren stekjes kunnen filteren, om te bepalen of ik een stekje wil hebben
 
-### Day 1 | 06-maart 2023** Time: 11:00 tot 17:00 (6 uur)
+### Day 1 | 06-maart 2023**Time: 11:00 tot 17:00 
 
 ## Projectboard
 In deze leertaak heb ik gebruik gemaakt van een project board om meer grip te krijgen op mijn taken en issues ingeschoten en vervolgens onderverdeeld volgens de MOSCOW-methode.
@@ -22,6 +22,7 @@ In deze leertaak heb ik gebruik gemaakt van een project board om meer grip te kr
 ## Briefing
 
 **Miro-board**
+
 Samen met medestudenten en de opdrachtgever gewerkt aan het project voor de buurtcampus. We hebben een interface inventory gemaakt en een selectie gemaakt van relevant studentenwerk uit semester 1. Daarnaast heb ik geanalyseerd welke content uit de REST API kan worden gebruikt voor de geselecteerde user stories. 
 
 In het Miro-board staat een verzameling van relevante studenten werk dat is gemaakt in Semester 1. 
@@ -40,11 +41,17 @@ Reactie opdrachtgever:
 
 
 ## Inrichten ontwikkelomgeving
+Ik heb de ontwikkelomgeving van Node klaargezet met behulp van de instructies in deze [Link](https://www.youtube.com/watch?v=ENrzD9HAZK4). Dit heeft mij geholpen om beter te begrijpen hoe ik de installatie zelf kan uitvoeren en klaarzetten. In de commando line heb ik zowel install express en install EJS uitgevoerd om te installeren. 
 
+Tijdens het installatieproces heb ik een aantal problemen ondervonden, zoals het niet kunnen ophalen van de package.json. Om dit op te lossen heb ik het npm init commando uitgevoerd om een bestand aan te maken in de projectmap. En ontstond er een error in de terminal die aangaf deze dat ik een type" module" ontbreek. Type: "module" is nodig om de Node module in te laden.
 
-Je gaat een server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON. Installeer de Node ontwikkelomgeving en installeer de packages die je nodig hebt. Maak de files en folders aan die je nodig hebt op de Node server.
+_ERROR INSTALLATIE PROCES_
 
-Test de Node server door de JSON van de REST API te fetchen en te loggen.
+<img width="500" alt="Screenshot 2023-03-06 at 18 13 45" src="https://user-images.githubusercontent.com/106346778/223370261-faba9208-0ba3-4bf8-8cf6-434b5b87bf95.png">
+
+Server-side V.S Client-side
+
+<img width="500" alt="Screenshot 2023-03-06 at 16 13 59" src="https://user-images.githubusercontent.com/106346778/223496832-69a265c2-825c-472f-96fe-23e8c794e6dc.png">
 
 
 ### Bronnen analyse fase
