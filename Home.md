@@ -16,9 +16,9 @@ P: Je combineert aangeboden principes en conventies op het gebied van frontend, 
 
 ## Deze opdracht is done als:
 
- ✅ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API 
+ ✅ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API [Code](https://github.com/mcphendriks/server-side-rendering)
 
- ✅ Je website is online gepubliceerd 
+ ✅ Je website is online gepubliceerd (Voor een gratis account van cyclic mag je maar 3 applicaties hosten bij)
 
  ✅ Je hebt je proces bijgehouden in de Wiki [Link -> Wiki](https://github.com/mcphendriks/server-side-rendering/wiki)
 
