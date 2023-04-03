@@ -1,4 +1,4 @@
-#Welcome to the server-side-rendering wiki!
+# Welcome to the server-side-rendering wiki!
 
 ## Reflectie
 Ik heb de reflectie geschreven met betrekking tot de bijbehorende development life-cycle.
@@ -14,7 +14,7 @@ P: Je combineert aangeboden principes en conventies op het gebied van frontend, 
 
 
 
-Deze opdracht is done als:
+## Deze opdracht is done als:
 
  ✅ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API 
 
